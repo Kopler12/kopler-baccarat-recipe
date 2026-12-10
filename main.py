@@ -6,6 +6,9 @@ fragrance's public notes, not the commercial formula.
 
 from pathlib import Path
 
+# I kept the sweetness on a short leash so the saffron stays airy instead of syrupy.
+# The long maceration is deliberate: this blend reads harsh early and only turns glassy with patience.
+
 ENTRY = """BR540-Inspired Home Perfume (30 ml, ~18% parfum)
 Original blend from public notes—not MFK formula.
 
